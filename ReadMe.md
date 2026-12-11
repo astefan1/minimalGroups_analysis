@@ -60,6 +60,7 @@ The analyses assume the following folder structure:
 9. Run exploratory analysis script with suffix 'interaction-ideology-extremity'. This reproduces exploratory results regarding the interaction effect of ideology and ideological extremity on intergroup bias. Due to the inadequate internal consistency of the composite bias measure, analyses were not only conducted using the composite bias measure, but also the individual bias measures (identification, Tajfel matrix points, traits).
 10. Run script 'nhb1_plot_asymmetry.Rmd' to generate the scatterplot depicting the relation between ideology and bias in both platforms.
 11. Run script 'nhb1\_exploratory\_noprereg\_demographicControls.Rmd' to re-run all analyses from point 4 (confirmatory analyses) while controlling for demographic variables (age, gender, education, ethnicity)
+12. Run scripts in folder 'nhb1\_exploratory\_attention-exclusion' to re-run all analyses from point 4 (confirmatory analyses) in a sample that *includes* participants who failed attention checks. You'll need to first run the preprocessing scripts, then the script 'nhb1\_exploratory\_noExcl.Rmd'.
 
 ### Study 2
 1. Open folder :file_folder: NHB2
@@ -71,6 +72,7 @@ The analyses assume the following folder structure:
 7. Run script 'nhb2_plot_asymmetry.Rmd' to generate the scatterplot depicting the relation between ideology and bias in both platforms.
 8. Run script 'nhb2_exploratory\_noprereg\_mediation-robustness.Rmd' for sensitivity analyses of confirmatory parallel mediation analysis
 9. Run script 'nhb2_exploratory\_noprereg\_demographicControls.Rmd' to re-run all analyses from point 3 (confirmatory analyses) while controlling for demographic variables (age, gender, education, ethnicity)
+10. Run scripts in folder 'nhb1\_exploratory\_attention-exclusion' to re-run all analyses from point 3 (confirmatory analyses) in a sample that *includes* participants who failed attention checks. You'll need to first run the preprocessing script, then the script 'nhb2\_exploratory\_noExcl.Rmd'.
 
 ### Study 3
 1. Open folder :file_folder: NHB3
@@ -82,6 +84,7 @@ The analyses assume the following folder structure:
 7. Run script 'nhb3_plot_asymmetry.Rmd' to generate the scatterplot depicting the relation between ideology and bias in both platforms.
 8. Run script 'nhb3_exploratory\_noprereg\_favoritism-and-derogation-separately.Rmd' to compute the non-preregistered exploratory analysis testing the condition effect for ingroup favoritism and outgroup derogation separately.
 9. Run script 'nhb3_exploratory\_noprereg\_demographicControls.Rmd' to re-run all analyses from point 3 (confirmatory analyses) while controlling for demographic variables (age, gender, education, ethnicity)
+10. Run scripts in folder 'nhb1\_exploratory\_attention-exclusion' to re-run all analyses from point 3 (confirmatory analyses) in a sample that *includes* participants who failed attention checks. You'll need to first run the preprocessing script, then the script 'nhb2\_exploratory\_noExcl.Rmd'.
 
 ### Analyses across all studies
 1. Open folder :file_folder: Meta
